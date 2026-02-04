@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi, I'm Ramez 👋
 
-<!--
-**ramez-alshehri/ramez-alshehri** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Data Science Student at University of Jeddah  
+📊 Interested in Machine Learning, Data Analysis, and AI  
+🚀 Currently building projects to strengthen my skills  
 
-Here are some ideas to get you started:
+## Skills
+- Python
+- SQL
+- Machine Learning
+- Data Visualization
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Goal
+To become a highly skilled data scientist and work on real-world impactful projects.
