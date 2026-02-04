@@ -12,3 +12,5 @@
 
 ## Goal
 To become a highly skilled data scientist and work on real-world impactful projects.
+## Featured Projects
+(Coming soon...)
