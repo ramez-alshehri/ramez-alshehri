@@ -1,38 +1,55 @@
-# Hi, I'm Ramez Alshehri
+<h1 align="center">Ramez Alshehri</h1>
+<p align="center"><strong>Data Science · Data Analytics · Machine Learning · Geospatial Analytics</strong></p>
+<p align="center">University of Jeddah | Saudi Arabia</p>
 
-**Data Science · Data Analytics · Machine Learning · Geospatial Analytics**
+---
 
-University of Jeddah | Saudi Arabia
+## About Me
 
-I work on data-driven projects that turn raw data into meaningful insights, predictive models, and practical decision-support tools. My interests include exploratory data analysis, spatial analytics, and applied machine learning.
+I work on data-driven projects that turn raw data into actionable insights, predictive models, and decision-support tools. My interests include exploratory data analysis, spatial analytics, and applied machine learning.
 
 ## Selected Projects
 
-| Project | Overview |
-| --- | --- |
-| **MUBSIR — Geospatial Analytics Platform** | Graduation team project focused on predicting road crash risk across urban zones using historical crash data, spatial features, and machine learning. |
-| **Jeddah Park Accessibility Analysis** | GIS project analyzing public park coverage using 500-meter service buffers and identifying underserved areas to support urban planning. |
-| **Fish Species Classification** | Computer vision team project using deep learning to distinguish four visually similar fish species from images. |
+### 01 · MUBSIR — Geospatial Analytics Platform
+**Graduation team project**
 
-Project repositories and documentation will be linked here as they become available for public release.
+Multi-city road crash risk prediction using historical crash data, spatial features, and machine learning.
+
+`Spatial Analytics` `Machine Learning` `H3`
+
+### 02 · Jeddah Park Accessibility Analysis
+**GIS team project**
+
+Spatial analysis of public park coverage and underserved residential areas to support urban planning.
+
+`ArcGIS` `Spatial Analysis` `Data Visualization`
+
+### 03 · Fish Species Classification
+**Deep learning team project**
+
+Image classification of four visually similar fish species in Saudi local markets.
+
+`Python` `TensorFlow` `CNN` `Computer Vision`
+
+> Project repositories are currently private. Public documentation and repository links will be added when cleared for release.
+
+---
 
 ## Technical Skills
 
-| Area | Tools & Methods |
+| Domain | Tools and methods |
 | --- | --- |
-| Programming & Databases | Python, SQL |
-| Data Analytics | Pandas, NumPy, exploratory data analysis, data cleaning, data visualization |
-| Machine Learning | Predictive modeling, classification, model evaluation |
-| Deep Learning | TensorFlow, Keras, convolutional neural networks (CNNs) |
-| Geospatial Analytics | ArcGIS / ArcMap, spatial analysis, GIS mapping, H3 spatial indexing |
-| Development Tools | Git, GitHub, Jupyter Notebook |
+| Programming & databases | Python · SQL |
+| Data analytics | Pandas · NumPy · Data cleaning · EDA · Data visualization |
+| Machine learning | Predictive modeling · Classification · Model evaluation |
+| Deep learning | TensorFlow · Keras · CNNs |
+| Geospatial analytics | ArcGIS / ArcMap · H3 · GIS mapping |
+| Development | Git · GitHub · Jupyter Notebook |
 
-## What I Focus On
+## Areas of Interest
 
-- Translating real-world problems into measurable analytical questions.
-- Building reproducible data analysis and machine learning workflows.
-- Evaluating models carefully and communicating findings clearly.
+- Business and exploratory data analytics
+- Applied machine learning and model evaluation
+- Geospatial intelligence and decision support
+- Reproducible analytical workflows
 
-## Connect
-
-[GitHub](https://github.com/ramez-alshehri)
